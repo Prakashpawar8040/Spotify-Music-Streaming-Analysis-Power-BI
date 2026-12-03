@@ -34,7 +34,7 @@ The interactive dashboard provides insights into music streaming performance, po
 - The Weeknd is displayed as the first artist name.
 *Note: These values represent the dashboard's displayed results and may change when filters are applied.*
 ## 6. Dashboard Preview
-![Spotify Music Streaming Dashboard](Images/Spotify_Dashboard.png)
+![Spotify Music Streaming Dashboard](./Spotify_Dashboard.png)
 ## 7. Project Files
 - Dashboard: Power BI (.pbix) file.
 - Images: Dashboard screenshot.
